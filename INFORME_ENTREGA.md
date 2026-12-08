@@ -1,7 +1,7 @@
 # Informe individual — Auditoría de catálogo de diamantes
 
-**Autor/a:** [completar]  
-**Fecha:** [completar]  
+**Autor/a:** [Milangela Dell'Aquila]  
+**Fecha:** [04-12-2026]  
 **Versión de los datos:** `datos/datos.csv`
 
 ## 1. Problema de negocio
