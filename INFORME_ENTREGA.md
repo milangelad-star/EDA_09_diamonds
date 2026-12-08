@@ -34,19 +34,19 @@
 
 ### Cualitativas
 
-Cut: Fair < Good < Very Good < Premium < Ideal
-Color: J (peor) < I < H < G < F < E < D (mejor)
-Clarity: I1 (peor) < SI2 < SI1 < VS2 < VS1 < VVS2 < VVS1 < IF (mejor)
+- Cut: Fair < Good < Very Good < Premium < Ideal
+- Color: J (peor) < I < H < G < F < E < D (mejor)
+- Clarity: I1 (peor) < SI2 < SI1 < VS2 < VS1 < VVS2 < VVS1 < IF (mejor)
 
-         Frecuencia  Freq. acumulada  Porcentaje (%)  % Acumulado
-cut                                                                
-Fair             1610             1610            2.98         2.98
-Good             4906             6516            9.10        12.08
-Very Good       12082            18598           22.40        34.48
-Premium         13791            32389           25.57        60.05
-Ideal           21551            53940           39.95       100.00]
+|  cut     | Frecuencia | Freq. acumulada | Porcentaje (%) | % Acumulado |
+|---|---|---|---|---|                                                         
+|Fair  |1610 | 1610  |  2.98 | 2.98|
+|Good  | 4906 | 6516 |  9.10 |  12.08|
+|Very Good | 12082  | 18598|  22.40 | 34.48|
+|Premium | 13791  | 32389 |25.57 |  60.05|
+|Ideal |  21551 | 53940 | 39.95 |  100.00|
 
-Analisis descriptivo de Cut: 
+- Analisis descriptivo de Cut: 
 [El catalogo contiene diamantes diferenciados por la calidad del corte,
 se puede observar que los grupos; Corte Ideal concentra el 40% de los diamantes del catalogo, seguido de Corte Premiun con 26% y el 34% restante, esta distribuido entre las tres categorias cortes Aceptable, Bueno y Muy bueno.  ]
 
