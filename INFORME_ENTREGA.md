@@ -55,10 +55,10 @@ Carat: escala de razón tiene cero real, Quilates
 Price (precio): escala de razón tiene cero real, USD
 
 [Interpreta centro, variabilidad y valores extremos, con unidades.]
-|  Variable | Media | Mediana | Diferencia Mx-Md |Q1 | Q2 !
+|  Variable | Media | Mediana | Diferencia Mx-Md |Q1 | Q2 |
 |---|---|---|---|---|---|                                                     
 |Price  |$3,933 | $2,401  |+$1,532 | $950 |$5,324.25 |
-|Carat | 0.7979 ct|   0.70 ct |+0.1 |  0.4 | 1.04 |
+|Carat | 0.7979 ct| 0.70 ct |+0.1 |  0.4 | 1.04 |
 
 
 - Tanto en precio (price, en USD) como en quilates (carat, en ct), el promedio es mayor que la mediana ($3,933 frente a $2,401 USD en precio, y 0.7979 ct frente a 0.70 ct en masa), lo que evidencia asimetría positiva (sesgo a la derecha) en el catálogo de 53,940 diamantes. 
