@@ -65,20 +65,42 @@ Price (precio): escala de razón tiene cero real, USD
 - En ambos casos, un subconjunto de piezas de mayor tamaño y precio más elevado tira de la media hacia arriba, por lo que la mediana refleja mejor el valor o peso «típico» de un diamante representativo del catálogo, mientras que el promedio captura el impacto de las piedras más grandes y costosas.
 
 ## 6. Gráficos
+- calidad de cort (cut - variable ordinal): Gráfico de barras horizontales ordenadas jerárquicamente (Fair hasta Ideal) con etiquetas directas de frecuencia absoluta y porcentaje, evitando gráficos circulares o barras desordenadas.
 
-[Incluye o referencia los gráficos del notebook y escribe una lectura de cada uno.]
+- Precio (price — variable numérica continua con fuerte asimetría derecha): Histograma con intervalos (bins) bien definidos (por ejemplo, tramos de $500 USD) y líneas verticales de referencia para la mediana ($2,401.00 USD) y la media ($3,933.00 USD), evitando dibujar puntos individuales que se solaparían.
+
+- Masa (carat — variable numérica continua con sesgo positivo y picos comerciales): Histograma de alta resolución (binwidth = 0.05 ct) con líneas de mediana (0.70 ct) y media (0.80 ct), que permite distinguir tanto la cola derecha como las concentraciones en pesos comerciales estándar (0.30, 0.50, 0.70, 1.00, 1.50 ct)
+
+Ver en notebook_eda.ipynb
 
 ## 7. Hallazgos principales
 
-**Hallazgo 1:** [completar]  
-**Hallazgo 2:** [completar]  
-**Hallazgo 3:** [opcional]
+**Hallazgo 1:**   
+* El inventario reúne 53,940 diamantes de corte redondo con 10 variables (carat, cut, color, clarity, depth, table, price, x, y, z), concentrado en calidades superiores de corte (Ideal con 21,551 piezas y Premium con 13,791).
+**Hallazgo 2:** 
+* Tanto price (media de $3,933.00 USD frente a mediana de $2,401.00 USD, con IQR de $4,374.00 USD entre $950.00 y $5,324.00 USD) como carat (media de 0.80 ct frente a mediana de 0.70 ct, con IQR de 0.64 ct entre 0.40 y 1.04 ct) presentan fuerte asimetría positiva y colas largas hacia piezas de mayor tamaño y valor.
+**Hallazgo 3:** 
+* Las proporciones (depth con mediana de 61.80% e IQR de 1.50; table con mediana de 57.00% e IQR de 3.00) muestran un núcleo central compacto pese a la dispersión de precios y quilates.
+ 
+
 
 ## 8. Recomendación y límites
 
-**Recomendación prudente:** [completar]  
-**Limitaciones y datos que faltan:** [completar]
+**Recomendación prudente:** 
+* Limpieza física y geométrica: Auditar y filtrar o aislar registros con x <= 0, y <= 0 o z <= 0, revisar extremos en y y z, y validar la coherencia de depth con la relación 2 * z / (x + y) antes de publicar fichas o entrenar modelos.
+
+* Métricas robustas en producto: Usar mediana e IQR para rangos de referencia y evaluar el precio segmentando conjuntamente por carat, cut, color y clarity.
+
+**Limitaciones y datos que faltan:** 
+* Trazabilidad temporal: No indica la fecha o el periodo en que se registraron los precios ni las transacciones, lo que impide medir inflación, estacionalidad o vigencia actual del mercado.
+
+* Contexto geográfico y de canal: Falta información sobre país, tienda, moneda local o canal de venta (online, mayorista, subasta) más allá de los precios expresados en dólares estadounidenses.
+
+* Certificación y procedencia: No incluye laboratorio gemológico (por ejemplo, GIA o IGI), número de certificado, fluorescencia, simetría ni pulido detallado más allá de cut, color y clarity.
+
+*Información de inventario y demanda: No especifica disponibilidad real, rotación, margen ni demanda por pieza, elementos necesarios para priorizar decisiones de catálogo o reposición.
 
 ## 9. Control de versiones
 
 [Resume brevemente qué avances has registrado y qué cambiarías en la siguiente iteración.]
+He registrado mejoras en la comprensión del proyecto y organizar por etapas
